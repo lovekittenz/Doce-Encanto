@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doce Encanto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favig.png">
+</head>
+
+<body>
+    
+    <nav>
+
+        <section id="home">
+
+        <div class="nav-container">
+
+            <div class="logo-container">
+
+                <div class="logo">
+                    <img src="logo.png" alt="Logo">
+                </div>
+
+            </div>
+
+            <div class="bar-container">
+
+                <div class="bar">
+                    <ul>
+                        <li>
+                            <a href="#home">Início</a>
+                            <a href="#about">Sobre</a>
+                            <a href="#products">Produtos</a>
+                            <a href="#gallery">Galeria</a>
+                            <a href="#contact">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+        </section>
+    </nav>
+
+    <header>
+    
+        <div class="home-container">
+
+            <div class="title-container">
+                <div class="title">
+                    <h1>Bem vindo ao Doce Encanto!</h1>
+                    <p>🍰 Seja para celebrar, presentear ou simplesmente se mimar, o Doce Encanto é o seu destino para momentos dignos de suspiros. Porque aqui, o luxo é doce, e a doçura é puro luxo 💗</p>
+                </div>
+            </div>
+
+            <div class="banner-container">
+                <div class="banner">
+                    <img src=banner.jpg alt="Banner">
+                </div>
+            </div>
+
+        </div>
+    
+    </header>
+
+
+    <main>
+
+        <div class="main-container">
+
+            <section id="about">
+
+                <div class="about-title">
+                    <h2>Sobre Nós</h2>
+                </div>
+
+            <div class="about-container">
+                <div class="about-text">
+                    <p>Nossa equipe de confeiteiros apaixonados está pronta para transformar cada doce em uma experiência inesquecível, unindo luxo e fofura em cada detalhe. Um lugar onde o açúcar encontra o glamour e cada detalhe é pensado para transformar simples momentos em memórias inesquecíveis. Aqui, cada doce é uma obra de arte cor-de-rosa, criada com ingredientes selecionados e um toque de amor que você pode sentir já no primeiro olhar. Entre cupcakes delicadamente decorados com pérolas comestíveis, macarons dignos de vitrine parisiense e bolos que parecem saídos de um conto de fadas, a experiência é tão encantadora para os olhos quanto para o paladar. Nossa doceria é o encontro perfeito entre luxo e fofura: o brilho sutil do ouro comestível, o aroma irresistível da baunilha francesa e a delicadeza das flores naturais que adornam cada criação. É como passear por um jardim encantado onde cada pétala é doce. Seja para celebrar, presentear ou simplesmente se mimar, o Doce Encanto Gourmet é o seu destino para momentos dignos de suspiros.</p>
+                </div>
+
+                <div class="about-img">
+                    <img src="sla.jpg" alt="Doces Coloridos">
+                </div>
+            </div>
+            </section>
+
+            <section id="products">
+
+                <div class="products-title">
+                    <h3>Nossas Delícias</h3>
+                </div>
+
+            <div class="products-container">
+
+                <div class="doces">
+                    <p>Bolos Especiais</p>
+                    <img src="bolos.jpg" alt="Bolos">
+                </div>
+
+                <div class="doces">
+                    <p>Doces Finos</p>
+                    <img src="doces_finos.jpg" alt="Doces Finos">
+                </div>
+
+                <div class="doces">
+                    <p>Brigadeiros</p>
+                    <img src="brigadeiros.jpg" alt="Brigadeiros">
+                </div>
+
+                <div class="doces">
+                    <p>Tortas</p>
+                    <img src="tortas.jpg" alt="Tortas">
+                </div>
+            </div>
+            </section>
+
+            <section id="gallery">
+
+                <div class="gallery-title">
+                    <h4>Galeria</h4>
+                </div>
+
+            <div class="gallery-container">
+                <div class="fotos">
+
+                    <img src="doces_1.jpg" alt="Doces">
+
+                    <img src="doces_2.jpg" alt="Doces">
+                
+                    <img src="doces_3.jpg" alt="Doces">
+                    
+                    <img src="doces_4.jpg" alt="Doces">
+                
+                    <img src="doces_5.jpg" alt="Doces">
+
+                    <img src="doces_6.jpg" alt="Doces">
+                    
+                </div>
+            </div>
+            </section>
+
+            <section id="contact">
+            <div class="contact-container">
+                <div class="form">
+                        <form>
+                        <h2>Nos envie a sua mensagem!</h2>
+
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                        <button type="submit">Enviar</button>
+                    </form>
+                    <script>
+                        const form = document.querySelector('form');
+                        form.addEventListener('submit', function(event) {
+                            event.preventDefault();
+                            alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+                            form.reset();
+                        });
+                    </script>
+                </div>
+            </div>
+
+                <div class="social-container">
+                    <div class="instagram">
+                        <a href="#instagram" <i class="fa-brands fa-instagram"></i></a>
+                    </div>
+
+                    <div class="whatsapp">
+                        <a href="#whatsapp" <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+
+                    <div class="facebook">
+                        <a href="#facebook" <i class="fa-brands fa-facebook"></i></a>
+                    </div>
+
+                    <div class="telefone">
+                        <p <i class="fa-solid fa-phone"></i> 99 9999-9999 </p>
+                    </div>
+
+                    <div class="email">
+                        <p <i class="fa-solid fa-envelope"></i> doce-encanto@email.com </p>
+                    </div>
+                </div>
+            
+            </section>
+        </div>
+</main>
+
+            <footer>
+                <div class="location">
+                    <h5>Endereço:</h5>
+                    <p>Rua,</p>
+                    <p>Número,</p>
+                    <p>Cidade, Estado.</p>
+                </div>
+
+                <div class="copyright">
+                    &copy; Doce Encato, Todos os direitos reservados.
+                </div>
+
+            </footer>
+
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+            <script src="script.js"></script>
+
+
+</body>
+
+</html>
